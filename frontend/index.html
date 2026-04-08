@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stock Intelligence</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Stock data intelligence</h1>
+    <p class="sub">NSE symbols from local CSV — open the API docs at <a href="/docs">/docs</a></p>
+  </header>
+  <main>
+    <section class="panel">
+      <h2>Companies</h2>
+      <ul id="companies"></ul>
+    </section>
+    <section class="panel grow">
+      <h2 id="chart-title">Select a symbol</h2>
+      <div class="summary" id="summary"></div>
+      <canvas id="price-chart" height="120"></canvas>
+    </section>
+    <section class="panel">
+      <h2>Compare</h2>
+      <label>Symbol 1 <input id="c1" type="text" placeholder="INFY" /></label>
+      <label>Symbol 2 <input id="c2" type="text" placeholder="TCS" /></label>
+      <button type="button" id="btn-compare">Compare</button>
+      <pre id="compare-out"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
